@@ -15,8 +15,8 @@ on:
     paths-ignore:
       - "**.md"
       - ".github/workflows/*validate*.yml"
-  schedule:
-    - cron: "05 10 * * *" # 10:05am UTC everyday
+  # schedule:
+  #   - cron: "05 10 * * *" # 10:05am UTC everyday
   workflow_dispatch:
 
 permissions:
